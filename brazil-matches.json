@@ -1,79 +1,373 @@
 {
   "source": "https://www.hltv.org/matches",
-  "scraped_at": "2026-11-28T11:41:08+00:00",
+  "scraped_at": "2026-11-29T11:52:12+00:00",
   "timezone": "America/Sao_Paulo",
   "total_matches": 1,
   "matches": [
     {
       "series": {
         "format": "md3",
-        "current_map": null,
-        "next_map": "Nuke - 32%",
-        "finished_maps": [],
+        "current_map": "Cache",
+        "next_map": "Cache - 58%",
+        "finished_maps": [
+          "Dust2"
+        ],
         "maps": [
           {
-            "name": "Nuke - 32%",
+            "name": "Cache - 58%",
             "status": "upcoming"
           },
           {
-            "name": "Nuke - 33%",
+            "name": "Dust2 - 58%",
             "status": "upcoming"
           },
           {
-            "name": "TBA",
+            "name": "Inferno - 69%",
+            "status": "upcoming"
+          },
+          {
+            "name": "Dust2 - 57%",
+            "status": "upcoming"
+          },
+          {
+            "name": "Cache - 64%",
+            "status": "upcoming"
+          },
+          {
+            "name": "Inferno - 70%",
+            "status": "upcoming"
+          },
+          {
+            "name": "Dust2",
+            "status": "done",
+            "score": {
+              "Imperial": 13,
+              "PARIVISION": 7
+            },
+            "half": "( 8 : 4 ; 5 : 3 )",
+            "stats_url": "https://www.hltv.org/stats/matches/mapstatsid/245221/imperial-vs-parivision",
+            "players": [
+              {
+                "nick": "saadzin",
+                "kills": 21,
+                "deaths": 7,
+                "kd_ratio": 3.0,
+                "adr": 93.0,
+                "kast": 85.0,
+                "rating": 1.95,
+                "team": "Imperial"
+              },
+              {
+                "nick": "chelo",
+                "kills": 15,
+                "deaths": 14,
+                "kd_ratio": 1.07,
+                "adr": 85.4,
+                "kast": 80.0,
+                "rating": 1.21,
+                "team": "Imperial"
+              },
+              {
+                "nick": "decenty",
+                "kills": 16,
+                "deaths": 13,
+                "kd_ratio": 1.23,
+                "adr": 91.7,
+                "kast": 75.0,
+                "rating": 1.03,
+                "team": "Imperial"
+              },
+              {
+                "nick": "noway",
+                "kills": 11,
+                "deaths": 13,
+                "kd_ratio": 0.85,
+                "adr": 56.1,
+                "kast": 75.0,
+                "rating": 0.93,
+                "team": "Imperial"
+              },
+              {
+                "nick": "VINI",
+                "kills": 8,
+                "deaths": 11,
+                "kd_ratio": 0.73,
+                "adr": 57.4,
+                "kast": 75.0,
+                "rating": 0.71,
+                "team": "Imperial"
+              },
+              {
+                "nick": "xiELO",
+                "kills": 13,
+                "deaths": 16,
+                "kd_ratio": 0.81,
+                "adr": 80.9,
+                "kast": 65.0,
+                "rating": 1.3,
+                "team": "PARIVISION"
+              },
+              {
+                "nick": "HObbit",
+                "kills": 11,
+                "deaths": 15,
+                "kd_ratio": 0.73,
+                "adr": 60.0,
+                "kast": 70.0,
+                "rating": 1.03,
+                "team": "PARIVISION"
+              },
+              {
+                "nick": "zweih",
+                "kills": 14,
+                "deaths": 14,
+                "kd_ratio": 1.0,
+                "adr": 69.0,
+                "kast": 60.0,
+                "rating": 0.99,
+                "team": "PARIVISION"
+              },
+              {
+                "nick": "FL1T",
+                "kills": 12,
+                "deaths": 14,
+                "kd_ratio": 0.86,
+                "adr": 62.1,
+                "kast": 75.0,
+                "rating": 0.88,
+                "team": "PARIVISION"
+              },
+              {
+                "nick": "Jame",
+                "kills": 8,
+                "deaths": 12,
+                "kd_ratio": 0.67,
+                "adr": 45.2,
+                "kast": 60.0,
+                "rating": 0.64,
+                "team": "PARIVISION"
+              }
+            ],
+            "mvp": {
+              "nick": "saadzin",
+              "kills": 21,
+              "deaths": 7,
+              "kd_ratio": 3.0,
+              "adr": 93.0,
+              "kast": 85.0,
+              "rating": 1.95,
+              "team": "Imperial"
+            }
+          },
+          {
+            "name": "Cache",
+            "status": "live",
+            "score": {
+              "Imperial": 6,
+              "PARIVISION": 6
+            },
+            "half": "( 6 : 6 ; -:- )"
+          },
+          {
+            "name": "Inferno",
             "status": "upcoming"
           }
         ]
       },
-      "time": "08:45",
-      "date": "2026-11-28",
+      "time": null,
+      "date": "2026-11-29",
       "event": "PGL Major Singapore 2026 Stage 2",
       "event_id": "9304",
-      "format": "bo1",
-      "live": false,
+      "format": "bo3",
+      "live": true,
       "stars": 1,
-      "match_id": "2400595",
-      "url": "https://www.hltv.org/matches/2400595/mibr-vs-imperial-pgl-major-singapore-2026-stage-2",
+      "match_id": "2400605",
+      "url": "https://www.hltv.org/matches/2400605/imperial-vs-parivision-pgl-major-singapore-2026-stage-2",
       "teams": [
-        {
-          "name": "MIBR",
-          "country": "Brazil",
-          "is_brazil": true
-        },
         {
           "name": "Imperial",
           "country": "Brazil",
           "is_brazil": true
+        },
+        {
+          "name": "PARIVISION",
+          "country": null,
+          "is_brazil": false
         }
       ],
+      "score": {
+        "rounds": {
+          "Imperial": 6,
+          "PARIVISION": 6
+        },
+        "maps": {
+          "Imperial": 1,
+          "PARIVISION": 0
+        }
+      },
+      "stats": [
+        {
+          "team": "Imperial",
+          "players": [
+            {
+              "nick": "saadzin",
+              "kills": 21,
+              "deaths": 7,
+              "kd_ratio": 3.0,
+              "adr": 93.0,
+              "kast": 85.0,
+              "rating": 1.95
+            },
+            {
+              "nick": "chelo",
+              "kills": 15,
+              "deaths": 14,
+              "kd_ratio": 1.07,
+              "adr": 85.4,
+              "kast": 80.0,
+              "rating": 1.21
+            },
+            {
+              "nick": "decenty",
+              "kills": 16,
+              "deaths": 13,
+              "kd_ratio": 1.23,
+              "adr": 91.7,
+              "kast": 75.0,
+              "rating": 1.03
+            },
+            {
+              "nick": "noway",
+              "kills": 11,
+              "deaths": 13,
+              "kd_ratio": 0.85,
+              "adr": 56.1,
+              "kast": 75.0,
+              "rating": 0.93
+            },
+            {
+              "nick": "VINI",
+              "kills": 8,
+              "deaths": 11,
+              "kd_ratio": 0.73,
+              "adr": 57.4,
+              "kast": 75.0,
+              "rating": 0.71
+            }
+          ]
+        },
+        {
+          "team": "PARIVISION",
+          "players": [
+            {
+              "nick": "xiELO",
+              "kills": 13,
+              "deaths": 16,
+              "kd_ratio": 0.81,
+              "adr": 80.9,
+              "kast": 65.0,
+              "rating": 1.3
+            },
+            {
+              "nick": "HObbit",
+              "kills": 11,
+              "deaths": 15,
+              "kd_ratio": 0.73,
+              "adr": 60.0,
+              "kast": 70.0,
+              "rating": 1.03
+            },
+            {
+              "nick": "zweih",
+              "kills": 14,
+              "deaths": 14,
+              "kd_ratio": 1.0,
+              "adr": 69.0,
+              "kast": 60.0,
+              "rating": 0.99
+            },
+            {
+              "nick": "FL1T",
+              "kills": 12,
+              "deaths": 14,
+              "kd_ratio": 0.86,
+              "adr": 62.1,
+              "kast": 75.0,
+              "rating": 0.88
+            },
+            {
+              "nick": "Jame",
+              "kills": 8,
+              "deaths": 12,
+              "kd_ratio": 0.67,
+              "adr": 45.2,
+              "kast": 60.0,
+              "rating": 0.64
+            }
+          ]
+        }
+      ],
+      "mvp": {
+        "nick": "saadzin",
+        "kills": 21,
+        "deaths": 7,
+        "kd_ratio": 3.0,
+        "adr": 93.0,
+        "kast": 85.0,
+        "rating": 1.95,
+        "team": "Imperial"
+      },
       "watch": [
         "https://kick.com/gaules",
-        "https://www.youtube.com/watch?v=1OoZJoHCCyk",
+        "https://www.twitch.tv/strogo",
+        "https://www.twitch.tv/bysl4m",
+        "https://www.youtube.com/watch?v=x_eetfm4gFI",
         "https://www.twitch.tv/pgl_cs2",
-        "https://www.twitch.tv/cs2_paragon_ru3",
-        "https://www.twitch.tv/CS2_maincast2",
-        "https://kick.com/michel",
+        "https://www.youtube.com/watch?v=n-WL-pdbZcs",
+        "https://www.youtube.com/watch?v=9bJ3Xea_mq4",
+        "https://www.twitch.tv/cs2_paragon_ru",
         "https://kick.com/polex",
-        "https://www.youtube.com/watch?v=VMn2rRt_XPY",
+        "https://www.twitch.tv/dmitry_lixxx",
+        "https://kick.com/michel",
+        "https://kick.com/madhousetv",
         "https://kick.com/pglcs2",
+        "https://www.twitch.tv/CS2_maincast2",
+        "https://www.youtube.com/watch?v=AuWFFsBb6E0",
+        "https://www.youtube.com/watch?v=6AZPuabGQCg",
+        "https://www.youtube.com/watch?v=j3xuY1NrNZ4",
+        "https://www.twitch.tv/perfecto_of",
+        "https://www.youtube.com/watch?v=TWbDHrvgIZ0",
+        "https://www.twitch.tv/forz9r",
+        "https://www.twitch.tv/adren",
+        "https://www.twitch.tv/bandurka",
         "https://www.twitch.tv/watchfulTVb",
-        "https://www.youtube.com/watch?v=4E8wIruYhEU",
-        "https://www.twitch.tv/keliencs",
-        "https://www.youtube.com/watch?v=lizzJN5ZOyk",
-        "https://kick.com/elmorocho7",
-        "https://www.youtube.com/watch?v=JpbmT1p90ks",
-        "https://kick.com/barstooltv",
-        "https://www.twitch.tv/mgfongabe",
-        "https://kick.com/locomas",
+        "https://www.twitch.tv/cs2_paragon_ru3",
+        "https://kick.com/sl4mtv",
+        "https://www.twitch.tv/krl_stream2",
+        "https://www.youtube.com/watch?v=Ulw0pKgbrp4",
+        "https://www.twitch.tv/kartash0v",
+        "https://kick.com/peacemaker",
+        "https://www.twitch.tv/bida",
+        "https://www.youtube.com/watch?v=m2G-patdg8E",
+        "https://www.twitch.tv/alrumtv",
+        "https://www.youtube.com/watch?v=r2UEvlrzTOQ",
+        "https://www.twitch.tv/keatzen",
+        "https://kick.com/bandurka",
+        "https://www.youtube.com/watch?v=IhoV9Eqc6Yo",
+        "https://kick.com/retake",
         "https://www.twitch.tv/okkocyber_b",
-        "https://www.twitch.tv/michel",
-        "https://www.youtube.com/watch?v=71CvJyIvRKw",
-        "https://kick.com/watchfultvb",
         "https://www.twitch.tv/raulezs",
-        "https://kick.com/geemz",
+        "https://www.twitch.tv/mgfongabe",
+        "https://www.twitch.tv/dristtv",
+        "https://kick.com/bida",
+        "https://www.twitch.tv/michel",
         "https://www.twitch.tv/peacemakerl",
-        "https://www.youtube.com/watch?v=jkdRAcdvuVs",
-        "https://kick.com/peacemaker"
+        "https://www.twitch.tv/madhousetv_",
+        "https://kick.com/watchfultvb",
+        "https://www.twitch.tv/gr0mjkeee",
+        "https://www.youtube.com/watch?v=wVHc4FHpaSg",
+        "https://www.twitch.tv/jhinx_gg",
+        "https://www.youtube.com/watch?v=da5uDh4kxhw"
       ],
       "event_info": {
         "name": "PGL Major Singapore 2026 Stage 2",
@@ -84,6 +378,41 @@
       }
     }
   ],
-  "liveScore": [],
+  "liveScore": [
+    {
+      "match_id": "2400605",
+      "url": "https://www.hltv.org/matches/2400605/imperial-vs-parivision-pgl-major-singapore-2026-stage-2",
+      "event": "PGL Major Singapore 2026 Stage 2",
+      "format": "bo3",
+      "teams": [
+        {
+          "name": "Imperial",
+          "country": "Brazil",
+          "is_brazil": true
+        },
+        {
+          "name": "PARIVISION",
+          "country": null,
+          "is_brazil": false
+        }
+      ],
+      "score": {
+        "rounds": {
+          "Imperial": 6,
+          "PARIVISION": 6
+        },
+        "maps": {
+          "Imperial": 1,
+          "PARIVISION": 0
+        }
+      },
+      "series_format": "md3",
+      "current_map": "Cache",
+      "next_map": "Cache - 58%",
+      "finished_maps": [
+        "Dust2"
+      ]
+    }
+  ],
   "http_calls": 3
 }
