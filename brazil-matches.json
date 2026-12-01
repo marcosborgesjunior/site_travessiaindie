@@ -1,36 +1,34 @@
 {
   "source": "https://www.hltv.org/matches",
-  "scraped_at": "2026-11-29T11:52:12+00:00",
+  "scraped_at": "2026-12-01T20:59:39+00:00",
   "timezone": "America/Sao_Paulo",
-  "total_matches": 1,
+  "total_matches": 3,
   "matches": [
     {
       "series": {
         "format": "md3",
-        "current_map": "Cache",
-        "next_map": "Cache - 58%",
-        "finished_maps": [
-          "Dust2"
-        ],
+        "current_map": null,
+        "next_map": "Mirage - 81%",
+        "finished_maps": [],
         "maps": [
           {
-            "name": "Cache - 58%",
+            "name": "Mirage - 81%",
             "status": "upcoming"
           },
           {
-            "name": "Dust2 - 58%",
+            "name": "Ancient - 61%",
             "status": "upcoming"
           },
           {
-            "name": "Inferno - 69%",
+            "name": "Inferno - 65%",
             "status": "upcoming"
           },
           {
-            "name": "Dust2 - 57%",
+            "name": "Ancient - 70%",
             "status": "upcoming"
           },
           {
-            "name": "Cache - 64%",
+            "name": "Mirage - 76%",
             "status": "upcoming"
           },
           {
@@ -38,381 +36,274 @@
             "status": "upcoming"
           },
           {
-            "name": "Dust2",
-            "status": "done",
-            "score": {
-              "Imperial": 13,
-              "PARIVISION": 7
-            },
-            "half": "( 8 : 4 ; 5 : 3 )",
-            "stats_url": "https://www.hltv.org/stats/matches/mapstatsid/245221/imperial-vs-parivision",
-            "players": [
-              {
-                "nick": "saadzin",
-                "kills": 21,
-                "deaths": 7,
-                "kd_ratio": 3.0,
-                "adr": 93.0,
-                "kast": 85.0,
-                "rating": 1.95,
-                "team": "Imperial"
-              },
-              {
-                "nick": "chelo",
-                "kills": 15,
-                "deaths": 14,
-                "kd_ratio": 1.07,
-                "adr": 85.4,
-                "kast": 80.0,
-                "rating": 1.21,
-                "team": "Imperial"
-              },
-              {
-                "nick": "decenty",
-                "kills": 16,
-                "deaths": 13,
-                "kd_ratio": 1.23,
-                "adr": 91.7,
-                "kast": 75.0,
-                "rating": 1.03,
-                "team": "Imperial"
-              },
-              {
-                "nick": "noway",
-                "kills": 11,
-                "deaths": 13,
-                "kd_ratio": 0.85,
-                "adr": 56.1,
-                "kast": 75.0,
-                "rating": 0.93,
-                "team": "Imperial"
-              },
-              {
-                "nick": "VINI",
-                "kills": 8,
-                "deaths": 11,
-                "kd_ratio": 0.73,
-                "adr": 57.4,
-                "kast": 75.0,
-                "rating": 0.71,
-                "team": "Imperial"
-              },
-              {
-                "nick": "xiELO",
-                "kills": 13,
-                "deaths": 16,
-                "kd_ratio": 0.81,
-                "adr": 80.9,
-                "kast": 65.0,
-                "rating": 1.3,
-                "team": "PARIVISION"
-              },
-              {
-                "nick": "HObbit",
-                "kills": 11,
-                "deaths": 15,
-                "kd_ratio": 0.73,
-                "adr": 60.0,
-                "kast": 70.0,
-                "rating": 1.03,
-                "team": "PARIVISION"
-              },
-              {
-                "nick": "zweih",
-                "kills": 14,
-                "deaths": 14,
-                "kd_ratio": 1.0,
-                "adr": 69.0,
-                "kast": 60.0,
-                "rating": 0.99,
-                "team": "PARIVISION"
-              },
-              {
-                "nick": "FL1T",
-                "kills": 12,
-                "deaths": 14,
-                "kd_ratio": 0.86,
-                "adr": 62.1,
-                "kast": 75.0,
-                "rating": 0.88,
-                "team": "PARIVISION"
-              },
-              {
-                "nick": "Jame",
-                "kills": 8,
-                "deaths": 12,
-                "kd_ratio": 0.67,
-                "adr": 45.2,
-                "kast": 60.0,
-                "rating": 0.64,
-                "team": "PARIVISION"
-              }
-            ],
-            "mvp": {
-              "nick": "saadzin",
-              "kills": 21,
-              "deaths": 7,
-              "kd_ratio": 3.0,
-              "adr": 93.0,
-              "kast": 85.0,
-              "rating": 1.95,
-              "team": "Imperial"
-            }
+            "name": "TBA",
+            "status": "upcoming"
           },
           {
-            "name": "Cache",
-            "status": "live",
-            "score": {
-              "Imperial": 6,
-              "PARIVISION": 6
-            },
-            "half": "( 6 : 6 ; -:- )"
+            "name": "TBA",
+            "status": "upcoming"
           },
           {
-            "name": "Inferno",
+            "name": "TBA",
             "status": "upcoming"
           }
         ]
       },
-      "time": null,
-      "date": "2026-11-29",
-      "event": "PGL Major Singapore 2026 Stage 2",
-      "event_id": "9304",
+      "time": "06:00",
+      "date": "2026-12-02",
+      "event": "PGL Major Singapore 2026",
+      "event_id": "8302",
       "format": "bo3",
-      "live": true,
-      "stars": 1,
-      "match_id": "2400605",
-      "url": "https://www.hltv.org/matches/2400605/imperial-vs-parivision-pgl-major-singapore-2026-stage-2",
+      "live": false,
+      "stars": 2,
+      "match_id": "2400761",
+      "url": "https://www.hltv.org/matches/2400761/legacy-vs-natus-vincere-pgl-major-singapore-2026",
       "teams": [
         {
-          "name": "Imperial",
+          "name": "Legacy",
           "country": "Brazil",
           "is_brazil": true
         },
         {
-          "name": "PARIVISION",
+          "name": "Natus Vincere",
           "country": null,
           "is_brazil": false
         }
       ],
-      "score": {
-        "rounds": {
-          "Imperial": 6,
-          "PARIVISION": 6
-        },
-        "maps": {
-          "Imperial": 1,
-          "PARIVISION": 0
-        }
-      },
-      "stats": [
-        {
-          "team": "Imperial",
-          "players": [
-            {
-              "nick": "saadzin",
-              "kills": 21,
-              "deaths": 7,
-              "kd_ratio": 3.0,
-              "adr": 93.0,
-              "kast": 85.0,
-              "rating": 1.95
-            },
-            {
-              "nick": "chelo",
-              "kills": 15,
-              "deaths": 14,
-              "kd_ratio": 1.07,
-              "adr": 85.4,
-              "kast": 80.0,
-              "rating": 1.21
-            },
-            {
-              "nick": "decenty",
-              "kills": 16,
-              "deaths": 13,
-              "kd_ratio": 1.23,
-              "adr": 91.7,
-              "kast": 75.0,
-              "rating": 1.03
-            },
-            {
-              "nick": "noway",
-              "kills": 11,
-              "deaths": 13,
-              "kd_ratio": 0.85,
-              "adr": 56.1,
-              "kast": 75.0,
-              "rating": 0.93
-            },
-            {
-              "nick": "VINI",
-              "kills": 8,
-              "deaths": 11,
-              "kd_ratio": 0.73,
-              "adr": 57.4,
-              "kast": 75.0,
-              "rating": 0.71
-            }
-          ]
-        },
-        {
-          "team": "PARIVISION",
-          "players": [
-            {
-              "nick": "xiELO",
-              "kills": 13,
-              "deaths": 16,
-              "kd_ratio": 0.81,
-              "adr": 80.9,
-              "kast": 65.0,
-              "rating": 1.3
-            },
-            {
-              "nick": "HObbit",
-              "kills": 11,
-              "deaths": 15,
-              "kd_ratio": 0.73,
-              "adr": 60.0,
-              "kast": 70.0,
-              "rating": 1.03
-            },
-            {
-              "nick": "zweih",
-              "kills": 14,
-              "deaths": 14,
-              "kd_ratio": 1.0,
-              "adr": 69.0,
-              "kast": 60.0,
-              "rating": 0.99
-            },
-            {
-              "nick": "FL1T",
-              "kills": 12,
-              "deaths": 14,
-              "kd_ratio": 0.86,
-              "adr": 62.1,
-              "kast": 75.0,
-              "rating": 0.88
-            },
-            {
-              "nick": "Jame",
-              "kills": 8,
-              "deaths": 12,
-              "kd_ratio": 0.67,
-              "adr": 45.2,
-              "kast": 60.0,
-              "rating": 0.64
-            }
-          ]
-        }
-      ],
-      "mvp": {
-        "nick": "saadzin",
-        "kills": 21,
-        "deaths": 7,
-        "kd_ratio": 3.0,
-        "adr": 93.0,
-        "kast": 85.0,
-        "rating": 1.95,
-        "team": "Imperial"
-      },
       "watch": [
-        "https://kick.com/gaules",
-        "https://www.twitch.tv/strogo",
-        "https://www.twitch.tv/bysl4m",
-        "https://www.youtube.com/watch?v=x_eetfm4gFI",
         "https://www.twitch.tv/pgl_cs2",
-        "https://www.youtube.com/watch?v=n-WL-pdbZcs",
-        "https://www.youtube.com/watch?v=9bJ3Xea_mq4",
-        "https://www.twitch.tv/cs2_paragon_ru",
-        "https://kick.com/polex",
-        "https://www.twitch.tv/dmitry_lixxx",
-        "https://kick.com/michel",
-        "https://kick.com/madhousetv",
-        "https://kick.com/pglcs2",
-        "https://www.twitch.tv/CS2_maincast2",
-        "https://www.youtube.com/watch?v=AuWFFsBb6E0",
-        "https://www.youtube.com/watch?v=6AZPuabGQCg",
-        "https://www.youtube.com/watch?v=j3xuY1NrNZ4",
-        "https://www.twitch.tv/perfecto_of",
-        "https://www.youtube.com/watch?v=TWbDHrvgIZ0",
-        "https://www.twitch.tv/forz9r",
-        "https://www.twitch.tv/adren",
-        "https://www.twitch.tv/bandurka",
+        "https://www.youtube.com/watch?v=wuavaDRo-8E",
         "https://www.twitch.tv/watchfulTVb",
-        "https://www.twitch.tv/cs2_paragon_ru3",
-        "https://kick.com/sl4mtv",
-        "https://www.twitch.tv/krl_stream2",
-        "https://www.youtube.com/watch?v=Ulw0pKgbrp4",
-        "https://www.twitch.tv/kartash0v",
-        "https://kick.com/peacemaker",
-        "https://www.twitch.tv/bida",
-        "https://www.youtube.com/watch?v=m2G-patdg8E",
-        "https://www.twitch.tv/alrumtv",
-        "https://www.youtube.com/watch?v=r2UEvlrzTOQ",
-        "https://www.twitch.tv/keatzen",
-        "https://kick.com/bandurka",
-        "https://www.youtube.com/watch?v=IhoV9Eqc6Yo",
-        "https://kick.com/retake",
-        "https://www.twitch.tv/okkocyber_b",
-        "https://www.twitch.tv/raulezs",
-        "https://www.twitch.tv/mgfongabe",
-        "https://www.twitch.tv/dristtv",
-        "https://kick.com/bida",
-        "https://www.twitch.tv/michel",
-        "https://www.twitch.tv/peacemakerl",
-        "https://www.twitch.tv/madhousetv_",
         "https://kick.com/watchfultvb",
-        "https://www.twitch.tv/gr0mjkeee",
-        "https://www.youtube.com/watch?v=wVHc4FHpaSg",
-        "https://www.twitch.tv/jhinx_gg",
-        "https://www.youtube.com/watch?v=da5uDh4kxhw"
+        "https://www.twitch.tv/raulezs",
+        "https://www.twitch.tv/cs2_paragon_ru3",
+        "https://www.youtube.com/watch?v=6Yz8R7G49i4",
+        "https://www.twitch.tv/mgfongabe",
+        "https://www.twitch.tv/tavarescs2",
+        "https://www.twitch.tv/krl_stream2",
+        "https://kick.com/pglcs2",
+        "https://kick.com/forg1",
+        "https://www.twitch.tv/mur_cs2",
+        "https://www.youtube.com/watch?v=B-IcG7ZHnp4",
+        "https://kick.com/polex",
+        "https://kick.com/gardemi",
+        "https://www.twitch.tv/rolexcs2"
       ],
       "event_info": {
-        "name": "PGL Major Singapore 2026 Stage 2",
-        "url": "https://www.hltv.org/events/9304/pgl-major-singapore-2026-stage-2",
-        "start": "2026-11-28",
-        "end": "2026-12-01",
-        "lan": true
+        "name": "PGL Major Singapore 2026",
+        "url": "https://www.hltv.org/events/8302/pgl-major-singapore-2026",
+        "start": "2026-12-02",
+        "end": "2026-12-13",
+        "location": "Singapore (Singapore)",
+        "prize": "$1,170,000",
+        "teams_count": 16
       }
-    }
-  ],
-  "liveScore": [
+    },
     {
-      "match_id": "2400605",
-      "url": "https://www.hltv.org/matches/2400605/imperial-vs-parivision-pgl-major-singapore-2026-stage-2",
-      "event": "PGL Major Singapore 2026 Stage 2",
+      "series": {
+        "format": "md3",
+        "current_map": null,
+        "next_map": "Dust2 - 44%",
+        "finished_maps": [],
+        "maps": [
+          {
+            "name": "Dust2 - 44%",
+            "status": "upcoming"
+          },
+          {
+            "name": "Nuke - 57%",
+            "status": "upcoming"
+          },
+          {
+            "name": "Mirage - 54%",
+            "status": "upcoming"
+          },
+          {
+            "name": "Nuke - 58%",
+            "status": "upcoming"
+          },
+          {
+            "name": "Dust2 - 47%",
+            "status": "upcoming"
+          },
+          {
+            "name": "Mirage - 58%",
+            "status": "upcoming"
+          },
+          {
+            "name": "TBA",
+            "status": "upcoming"
+          },
+          {
+            "name": "TBA",
+            "status": "upcoming"
+          },
+          {
+            "name": "TBA",
+            "status": "upcoming"
+          }
+        ]
+      },
+      "time": "08:30",
+      "date": "2026-12-02",
+      "event": "PGL Major Singapore 2026",
+      "event_id": "8302",
       "format": "bo3",
+      "live": false,
+      "stars": 2,
+      "match_id": "2400762",
+      "url": "https://www.hltv.org/matches/2400762/furia-vs-ninjas-in-pyjamas-pgl-major-singapore-2026",
       "teams": [
         {
-          "name": "Imperial",
+          "name": "FURIA",
           "country": "Brazil",
           "is_brazil": true
         },
         {
-          "name": "PARIVISION",
+          "name": "Ninjas in Pyjamas",
           "country": null,
           "is_brazil": false
         }
       ],
-      "score": {
-        "rounds": {
-          "Imperial": 6,
-          "PARIVISION": 6
-        },
-        "maps": {
-          "Imperial": 1,
-          "PARIVISION": 0
-        }
+      "watch": [
+        "https://www.twitch.tv/krl_stream",
+        "https://www.twitch.tv/pgl",
+        "https://www.twitch.tv/bysl4m",
+        "https://www.twitch.tv/heatoncs",
+        "https://www.twitch.tv/adren",
+        "https://www.twitch.tv/izakooo",
+        "https://www.twitch.tv/esport1TV",
+        "https://www.twitch.tv/gobbtv",
+        "https://www.twitch.tv/segal",
+        "https://www.youtube.com/watch?v=OYaWhxdU4U8",
+        "https://www.twitch.tv/watchfulTV",
+        "https://www.twitch.tv/esportsbulgaria",
+        "https://www.twitch.tv/x9nium",
+        "https://www.twitch.tv/psp1g",
+        "https://www.twitch.tv/raulezs",
+        "https://www.youtube.com/watch?v=ttWmPGE3hOk",
+        "https://www.twitch.tv/cs2_paragon_ru2",
+        "https://www.youtube.com/watch?v=7Ya4QnNFNBw",
+        "https://www.twitch.tv/redcs",
+        "https://www.youtube.com/watch?v=rwOcxXMROzg",
+        "https://kick.com/tris_mara",
+        "https://www.twitch.tv/dima_wallhacks",
+        "https://www.twitch.tv/Trottah",
+        "https://www.youtube.com/watch?v=SaVO-z-489k",
+        "https://kick.com/pgl",
+        "https://kick.com/zurys1337",
+        "https://www.youtube.com/watch?v=UbPiBOq5c20",
+        "https://kick.com/watchfultv",
+        "https://kick.com/x9nium",
+        "https://kick.com/forg1",
+        "https://kick.com/bopomo",
+        "https://www.youtube.com/watch?v=9Dz188_o20U",
+        "https://kick.com/trottah",
+        "https://www.twitch.tv/bopomo_",
+        "https://www.youtube.com/watch?v=xvRZUTSoUWU",
+        "https://www.twitch.tv/madhousetv_",
+        "https://kick.com/albi1985",
+        "https://kick.com/elmorocho7",
+        "https://kick.com/heaton",
+        "https://kick.com/sl4mtv",
+        "https://www.youtube.com/watch?v=e7OGDT3_Hw0",
+        "https://kick.com/bladeito",
+        "https://www.youtube.com/watch?v=B-IcG7ZHnp4",
+        "https://kick.com/cskyf",
+        "https://kick.com/esportsbg",
+        "https://kick.com/krl_stream",
+        "https://kick.com/polex",
+        "https://www.twitch.tv/lamm1k",
+        "https://www.twitch.tv/blackelespanolito",
+        "https://kick.com/blackelespanolito",
+        "https://www.twitch.tv/jhinx_gg",
+        "https://kick.com/madhousetv",
+        "https://www.youtube.com/watch?v=pgfC154w3BQ",
+        "https://kick.com/viperdemon"
+      ],
+      "event_info": {
+        "name": "PGL Major Singapore 2026",
+        "url": "https://www.hltv.org/events/8302/pgl-major-singapore-2026",
+        "start": "2026-12-02",
+        "end": "2026-12-13",
+        "location": "Singapore (Singapore)",
+        "prize": "$1,170,000",
+        "teams_count": 16
+      }
+    },
+    {
+      "series": {
+        "format": "md3",
+        "current_map": null,
+        "next_map": "Dust2 - 70%",
+        "finished_maps": [],
+        "maps": [
+          {
+            "name": "Dust2 - 70%",
+            "status": "upcoming"
+          },
+          {
+            "name": "Mirage - 79%",
+            "status": "upcoming"
+          },
+          {
+            "name": "Anubis - 60%",
+            "status": "upcoming"
+          },
+          {
+            "name": "Mirage - 77%",
+            "status": "upcoming"
+          },
+          {
+            "name": "Dust2 - 75%",
+            "status": "upcoming"
+          },
+          {
+            "name": "Anubis - 63%",
+            "status": "upcoming"
+          },
+          {
+            "name": "TBA",
+            "status": "upcoming"
+          },
+          {
+            "name": "TBA",
+            "status": "upcoming"
+          },
+          {
+            "name": "TBA",
+            "status": "upcoming"
+          }
+        ]
       },
-      "series_format": "md3",
-      "current_map": "Cache",
-      "next_map": "Cache - 58%",
-      "finished_maps": [
-        "Dust2"
+      "time": "19:00",
+      "date": "2026-12-03",
+      "event": "ESL Challenger League Season 52 South America Cup 4",
+      "event_id": "9386",
+      "format": "bo3",
+      "live": false,
+      "stars": 0,
+      "match_id": "2400958",
+      "url": "https://www.hltv.org/matches/2400958/pain-vs-red-canids-academy-esl-challenger-league-season-52-south-america-cup-4",
+      "teams": [
+        {
+          "name": "paiN",
+          "country": "Brazil",
+          "is_brazil": true
+        },
+        {
+          "name": "RED Canids Academy",
+          "country": null,
+          "is_brazil": false
+        }
+      ],
+      "watch": [
+        "https://kick.com/tris_mara",
+        "https://www.twitch.tv/tris_mara",
+        "https://www.youtube.com/watch?v=SzLYrkCnOS4"
       ]
     }
   ],
-  "http_calls": 3
+  "liveScore": [],
+  "http_calls": 5
 }
