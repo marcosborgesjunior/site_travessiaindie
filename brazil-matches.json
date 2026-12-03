@@ -1,6 +1,6 @@
 {
   "source": "https://www.hltv.org/matches",
-  "scraped_at": "2026-12-01T20:59:39+00:00",
+  "scraped_at": "2026-12-03T02:08:34+00:00",
   "timezone": "America/Sao_Paulo",
   "total_matches": 3,
   "matches": [
@@ -8,31 +8,31 @@
       "series": {
         "format": "md3",
         "current_map": null,
-        "next_map": "Mirage - 81%",
+        "next_map": "Ancient - 61%",
         "finished_maps": [],
         "maps": [
-          {
-            "name": "Mirage - 81%",
-            "status": "upcoming"
-          },
           {
             "name": "Ancient - 61%",
             "status": "upcoming"
           },
           {
-            "name": "Inferno - 65%",
+            "name": "Dust2 - 62%",
             "status": "upcoming"
           },
           {
-            "name": "Ancient - 70%",
+            "name": "Mirage - 86%",
             "status": "upcoming"
           },
           {
-            "name": "Mirage - 76%",
+            "name": "Dust2 - 62%",
             "status": "upcoming"
           },
           {
-            "name": "Inferno - 70%",
+            "name": "Ancient - 54%",
+            "status": "upcoming"
+          },
+          {
+            "name": "Mirage - 87%",
             "status": "upcoming"
           },
           {
@@ -49,42 +49,51 @@
           }
         ]
       },
-      "time": "06:00",
-      "date": "2026-12-02",
+      "time": "03:30",
+      "date": "2026-12-03",
       "event": "PGL Major Singapore 2026",
       "event_id": "8302",
       "format": "bo3",
       "live": false,
       "stars": 2,
-      "match_id": "2400761",
-      "url": "https://www.hltv.org/matches/2400761/legacy-vs-natus-vincere-pgl-major-singapore-2026",
+      "match_id": "2400767",
+      "url": "https://www.hltv.org/matches/2400767/betboom-vs-legacy-pgl-major-singapore-2026",
       "teams": [
+        {
+          "name": "BETBOOM",
+          "country": null,
+          "is_brazil": false
+        },
         {
           "name": "Legacy",
           "country": "Brazil",
           "is_brazil": true
-        },
-        {
-          "name": "Natus Vincere",
-          "country": null,
-          "is_brazil": false
         }
       ],
       "watch": [
+        "https://kick.com/gaules",
+        "https://www.twitch.tv/qrushcsgo",
         "https://www.twitch.tv/pgl_cs2",
-        "https://www.youtube.com/watch?v=wuavaDRo-8E",
+        "https://www.youtube.com/watch?v=Vz0HzIrMyfA",
         "https://www.twitch.tv/watchfulTVb",
+        "https://www.twitch.tv/CS2_maincast2",
         "https://kick.com/watchfultvb",
-        "https://www.twitch.tv/raulezs",
+        "https://www.twitch.tv/cs2_paragon_ru",
+        "https://www.twitch.tv/peacemakerl",
         "https://www.twitch.tv/cs2_paragon_ru3",
         "https://www.youtube.com/watch?v=6Yz8R7G49i4",
+        "https://www.twitch.tv/keliencs",
         "https://www.twitch.tv/mgfongabe",
-        "https://www.twitch.tv/tavarescs2",
+        "https://www.youtube.com/watch?v=pmxk9FUetHc",
+        "https://www.youtube.com/watch?v=OaMvNsIFqhI",
+        "https://www.youtube.com/watch?v=K-QMwnuFbxM",
+        "https://kick.com/tris_mara",
         "https://www.twitch.tv/krl_stream2",
         "https://kick.com/pglcs2",
-        "https://kick.com/forg1",
-        "https://www.twitch.tv/mur_cs2",
-        "https://www.youtube.com/watch?v=B-IcG7ZHnp4",
+        "https://kick.com/peacemaker",
+        "https://kick.com/elmorocho7",
+        "https://www.youtube.com/watch?v=zld7NLE1d9U",
+        "https://kick.com/barstooltv",
         "https://kick.com/polex",
         "https://kick.com/gardemi",
         "https://www.twitch.tv/rolexcs2"
@@ -94,40 +103,38 @@
         "url": "https://www.hltv.org/events/8302/pgl-major-singapore-2026",
         "start": "2026-12-02",
         "end": "2026-12-13",
-        "location": "Singapore (Singapore)",
-        "prize": "$1,170,000",
-        "teams_count": 16
+        "lan": true
       }
     },
     {
       "series": {
         "format": "md3",
         "current_map": null,
-        "next_map": "Dust2 - 44%",
+        "next_map": "Inferno - 61%",
         "finished_maps": [],
         "maps": [
           {
-            "name": "Dust2 - 44%",
+            "name": "Inferno - 61%",
             "status": "upcoming"
           },
           {
-            "name": "Nuke - 57%",
+            "name": "Ancient - 79%",
             "status": "upcoming"
           },
           {
-            "name": "Mirage - 54%",
+            "name": "Mirage - 59%",
             "status": "upcoming"
           },
           {
-            "name": "Nuke - 58%",
+            "name": "Ancient - 72%",
             "status": "upcoming"
           },
           {
-            "name": "Dust2 - 47%",
+            "name": "Inferno - 65%",
             "status": "upcoming"
           },
           {
-            "name": "Mirage - 58%",
+            "name": "Mirage - 66%",
             "status": "upcoming"
           },
           {
@@ -145,14 +152,14 @@
         ]
       },
       "time": "08:30",
-      "date": "2026-12-02",
+      "date": "2026-12-03",
       "event": "PGL Major Singapore 2026",
       "event_id": "8302",
       "format": "bo3",
       "live": false,
-      "stars": 2,
-      "match_id": "2400762",
-      "url": "https://www.hltv.org/matches/2400762/furia-vs-ninjas-in-pyjamas-pgl-major-singapore-2026",
+      "stars": 3,
+      "match_id": "2400770",
+      "url": "https://www.hltv.org/matches/2400770/furia-vs-natus-vincere-pgl-major-singapore-2026",
       "teams": [
         {
           "name": "FURIA",
@@ -160,122 +167,83 @@
           "is_brazil": true
         },
         {
-          "name": "Ninjas in Pyjamas",
+          "name": "Natus Vincere",
           "country": null,
           "is_brazil": false
         }
       ],
       "watch": [
-        "https://www.twitch.tv/krl_stream",
+        "https://kick.com/gaules",
+        "https://www.twitch.tv/CS2_maincast",
+        "https://www.youtube.com/watch?v=wrcvyHIIXXk",
         "https://www.twitch.tv/pgl",
         "https://www.twitch.tv/bysl4m",
-        "https://www.twitch.tv/heatoncs",
         "https://www.twitch.tv/adren",
-        "https://www.twitch.tv/izakooo",
+        "https://www.twitch.tv/dupreeh",
         "https://www.twitch.tv/esport1TV",
-        "https://www.twitch.tv/gobbtv",
+        "https://www.twitch.tv/krl_stream",
+        "https://www.twitch.tv/pelaajatcom",
+        "https://www.youtube.com/watch?v=HbU6hYn3JVE",
+        "https://www.youtube.com/watch?v=jt37ctUNv-0",
         "https://www.twitch.tv/segal",
-        "https://www.youtube.com/watch?v=OYaWhxdU4U8",
+        "https://www.youtube.com/watch?v=wsOLGm305Dk",
         "https://www.twitch.tv/watchfulTV",
+        "https://www.youtube.com/watch?v=Owmu6EU8zLM",
         "https://www.twitch.tv/esportsbulgaria",
+        "https://www.twitch.tv/xhocii",
         "https://www.twitch.tv/x9nium",
-        "https://www.twitch.tv/psp1g",
-        "https://www.twitch.tv/raulezs",
-        "https://www.youtube.com/watch?v=ttWmPGE3hOk",
+        "https://www.youtube.com/watch?v=4ZOxmcSMPsI",
+        "https://www.twitch.tv/cs2_paragon_ru",
         "https://www.twitch.tv/cs2_paragon_ru2",
-        "https://www.youtube.com/watch?v=7Ya4QnNFNBw",
-        "https://www.twitch.tv/redcs",
-        "https://www.youtube.com/watch?v=rwOcxXMROzg",
-        "https://kick.com/tris_mara",
-        "https://www.twitch.tv/dima_wallhacks",
+        "https://www.twitch.tv/peacemakerl",
+        "https://www.youtube.com/watch?v=pCJawPjw-9Y",
+        "https://www.youtube.com/watch?v=6Yz8R7G49i4",
+        "https://www.youtube.com/watch?v=pmxk9FUetHc",
+        "https://www.youtube.com/watch?v=K-QMwnuFbxM",
+        "https://www.twitch.tv/prcs",
         "https://www.twitch.tv/Trottah",
-        "https://www.youtube.com/watch?v=SaVO-z-489k",
+        "https://www.twitch.tv/vanfantv",
+        "https://www.youtube.com/watch?v=iyRk9gOxDt8",
         "https://kick.com/pgl",
         "https://kick.com/zurys1337",
-        "https://www.youtube.com/watch?v=UbPiBOq5c20",
         "https://kick.com/watchfultv",
         "https://kick.com/x9nium",
-        "https://kick.com/forg1",
-        "https://kick.com/bopomo",
-        "https://www.youtube.com/watch?v=9Dz188_o20U",
+        "https://www.twitch.tv/r_nicolino",
+        "https://www.youtube.com/watch?v=iPSq1jTGAi4",
         "https://kick.com/trottah",
-        "https://www.twitch.tv/bopomo_",
-        "https://www.youtube.com/watch?v=xvRZUTSoUWU",
+        "https://www.youtube.com/watch?v=ShlkUmiosek",
+        "https://kick.com/peacemaker",
+        "https://www.youtube.com/watch?v=Y7m9j-hNOPQ",
         "https://www.twitch.tv/madhousetv_",
-        "https://kick.com/albi1985",
+        "https://kick.com/r_nicolino",
         "https://kick.com/elmorocho7",
-        "https://kick.com/heaton",
+        "https://www.youtube.com/watch?v=p5hIAO1nAhg",
         "https://kick.com/sl4mtv",
-        "https://www.youtube.com/watch?v=e7OGDT3_Hw0",
+        "https://kick.com/jaxi",
+        "https://www.youtube.com/watch?v=xr70kPaKXdI",
         "https://kick.com/bladeito",
-        "https://www.youtube.com/watch?v=B-IcG7ZHnp4",
+        "https://www.youtube.com/watch?v=zld7NLE1d9U",
         "https://kick.com/cskyf",
         "https://kick.com/esportsbg",
+        "https://kick.com/tvarenaesport",
+        "https://kick.com/oskartommy",
         "https://kick.com/krl_stream",
         "https://kick.com/polex",
         "https://www.twitch.tv/lamm1k",
-        "https://www.twitch.tv/blackelespanolito",
-        "https://kick.com/blackelespanolito",
-        "https://www.twitch.tv/jhinx_gg",
+        "https://kick.com/gardemi",
+        "https://kick.com/pelaajatcom",
         "https://kick.com/madhousetv",
-        "https://www.youtube.com/watch?v=pgfC154w3BQ",
-        "https://kick.com/viperdemon"
+        "https://kick.com/wastzera"
       ],
       "event_info": {
         "name": "PGL Major Singapore 2026",
         "url": "https://www.hltv.org/events/8302/pgl-major-singapore-2026",
         "start": "2026-12-02",
         "end": "2026-12-13",
-        "location": "Singapore (Singapore)",
-        "prize": "$1,170,000",
-        "teams_count": 16
+        "lan": true
       }
     },
     {
-      "series": {
-        "format": "md3",
-        "current_map": null,
-        "next_map": "Dust2 - 70%",
-        "finished_maps": [],
-        "maps": [
-          {
-            "name": "Dust2 - 70%",
-            "status": "upcoming"
-          },
-          {
-            "name": "Mirage - 79%",
-            "status": "upcoming"
-          },
-          {
-            "name": "Anubis - 60%",
-            "status": "upcoming"
-          },
-          {
-            "name": "Mirage - 77%",
-            "status": "upcoming"
-          },
-          {
-            "name": "Dust2 - 75%",
-            "status": "upcoming"
-          },
-          {
-            "name": "Anubis - 63%",
-            "status": "upcoming"
-          },
-          {
-            "name": "TBA",
-            "status": "upcoming"
-          },
-          {
-            "name": "TBA",
-            "status": "upcoming"
-          },
-          {
-            "name": "TBA",
-            "status": "upcoming"
-          }
-        ]
-      },
       "time": "19:00",
       "date": "2026-12-03",
       "event": "ESL Challenger League Season 52 South America Cup 4",
@@ -297,11 +265,12 @@
           "is_brazil": false
         }
       ],
-      "watch": [
-        "https://kick.com/tris_mara",
-        "https://www.twitch.tv/tris_mara",
-        "https://www.youtube.com/watch?v=SzLYrkCnOS4"
-      ]
+      "event_info": {
+        "name": "ESL Challenger League Season 52 South America Cup 4",
+        "url": "https://www.hltv.org/events/9386/esl-challenger-league-season-52-south-america-cup-4",
+        "start": "2026-12-03",
+        "end": "2026-12-10"
+      }
     }
   ],
   "liveScore": [],
